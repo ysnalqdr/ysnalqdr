@@ -1,53 +1,35 @@
-# Muhammad Yasin Al'Qadri
+Hi, I'm Muhammad Yasin Al'Qadri. This is my GitHub, where I keep the projects
+I'm building while studying Information Technology at Universitas Bina Sarana
+Informatika.
 
-Information Technology student at Bina Sarana Informatika University, focused on backend engineering.
-Looking for a backend internship in 2027.
+Right now I'm most focused on two things: SoundWave, a concert ticketing
+system, and backend-journey, a record of how I'm learning backend engineering.
 
-I build small services and write down what I learn. Right now my main focus is Java
-and Spring Boot; the project below was built with Node.js, which is what I had before
-I started on Java.
+SoundWave is a ticketing system where users pick a seat, pay through a payment
+gateway, and receive a QR ticket that can be verified without an internet
+connection. I built the backend in Node.js and Express with Firestore, and the
+client in Flutter. The parts I care about most are the ones that are easy to get
+wrong: seat booking runs inside an atomic transaction so two people cannot buy
+the same seat, Midtrans webhooks are verified by signature before any order is
+marked as paid, and every ticket is signed with Ed25519 so it cannot be forged.
+The backend has a test suite covering pricing, stock, refunds, and notifications.
 
-Most of what I know came from building and breaking things. When something does not
-work, I read the error, check the docs, and write down what went wrong so I do not
-repeat it.
+backend-journey is a 48-week plan toward a backend engineering internship. Each
+week I publish what I built, what confused me, and what I got wrong. The plan
+starts with JavaScript and HTTP, moves into Java and Spring Boot, and ends with
+porting the SoundWave backend to Spring. It is public because the record of
+learning turned out to be more useful than the result.
 
-## Skills
+Before that I built two Laravel applications — a fire emergency reporting system
+and a multi-role marketplace. That is where I learned PHP, MySQL, and how much of
+a web application is really about permissions and state rather than features.
+Neither is in the spotlight now, but they are the reason I can read a codebase
+I did not write.
 
-| Level | Technologies |
-| :--- | :--- |
-| **Core** | Java, JavaScript, Node.js, Express, MySQL, Git |
-| **Working knowledge** | PHP, Laravel, PostgreSQL, Firestore |
-| **Currently learning** | Spring Boot, Go, TypeScript, Python, Docker, Linux |
+I'm interested in backend engineering, especially transactional correctness,
+authentication, and payment systems. I'm looking for an internship starting
+October 2027. If any of this is relevant to what you're working on, feel free to
+reach out by email.
 
-Grouped by depth of use, not by how many I can name. Anything outside Core still
-needs the documentation open while I work.
-
-## Featured project
-
-### SoundWave concert ticketing
-A ticketing system for concerts. Users pick a seat, pay through a payment gateway,
-and get a QR ticket that can be checked offline.
-
-- Backend in Node.js and Express, data in Firestore
-- Payments through Midtrans, with webhook signatures verified server-side
-- Each ticket is signed with Ed25519, so it cannot be forged
-- Client app in Flutter
-- Test suite covering pricing, stock, refund, and notification flows
-
-The part that took the longest was seat booking. Two people can click the same seat
-at almost the same moment, and only one of them should get it. I used an atomic
-transaction so the second request fails cleanly instead of double-booking.
-
-[backend](https://github.com/ysnalqdr/soundwave-backend) – [client](https://github.com/ysnalqdr/SoundWave)
-
-## Education
-
-**Universitas Bina Sarana Informatika**  S1 Teknologi Informasi, 2024 – present
-
-Relevant coursework: Database Systems, Data Structures and Algorithms, Computer
-Networks, Operating Systems, Web Programming.
-
-## Currently
-
-Following a 48-week plan: Java fundamentals → Spring Boot → deployment. Weekly notes
-and mistakes go in [backend-journey](https://github.com/ysnalqdr/backend-journey).
+P.S. The SoundWave backend still runs behind a Cloudflare Tunnel rather than a
+real host. That is the next thing on the list.
