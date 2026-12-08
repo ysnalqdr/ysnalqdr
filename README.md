@@ -20,7 +20,7 @@ starts with JavaScript and HTTP, moves into Java and Spring Boot, and ends with
 porting the SoundWave backend to Spring. It is public because the record of
 learning turned out to be more useful than the result.
 
-Before that I built two Laravel applications — a fire emergency reporting system
+Before that I built two Laravel applications a fire emergency reporting system
 and a multi-role marketplace. That is where I learned PHP, MySQL, and how much of
 a web application is really about permissions and state rather than features.
 Neither is in the spotlight now, but they are the reason I can read a codebase
